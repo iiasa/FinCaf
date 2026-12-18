@@ -25,3 +25,5 @@ keywords:
 # Add date-released when the first public release is created.
 license: MIT
 # Add a DOI if a versioned software archive is registered later.
+date-released: 2026-12-18
+url: "https://github.com/iiasa/FinCaf"
