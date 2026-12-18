@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use FinCaf in your research, please cite the software using the metadata below."
+title: "FinCaf"
+type: software
+authors:
+  - family-names: Lindner
+    given-names: Soeren
+    affiliation: "International Institute for Applied Systems Analysis (IIASA)"
+    email: Lindner@iiasa.ac.at
+version: "1.0.0"
+abstract: >-
+  A modular, activity-based farm-level financial and economic model for
+  assessing the economics of ecosystem-based adaptation in smallholder
+  coffee agroforestry systems. FinCaf links annual agronomic input-output
+  schedules to cash and economic accounts and supports baseline-intervention
+  comparisons, including resource requirements, profitability and financing.
+keywords:
+  - coffee agroforestry
+  - ecosystem-based adaptation
+  - smallholder agriculture
+  - farm economics
+  - financial assessment
+  - R
+# Add repository-code after confirming the final GitHub URL.
+# Add date-released when the first public release is created.
+license: MIT
+# Add a DOI if a versioned software archive is registered later.
