@@ -6,7 +6,7 @@ FinCaf is a modular, activity-based financial and economic accounting model deve
 
 The model distinguishes cash expenditures and sales receipts from the full economic value of farm resources and production, including family labor, internally sourced inputs and products retained for household consumption. It reports annual costs and revenues, investment requirements, resource use, discounted returns and financing gaps for specified management and economic scenarios.
 
-FinCaf provides five literature-informed reference profiles (rustic, traditional polyculture, commercial polyculture, shaded monoculture and full-sun monoculture) and an option to define a user-specific farm. The full-sun reference is a hypothetical smallholder comparator. The generalized parameter workbook supports international applications, while the Mexican workbook contains a reference economic parameterization with regional contexts.
+FinCaf provides five reference profiles (rustic, traditional polyculture, commercial polyculture, shaded monoculture and full-sun monoculture) that are based on an extensive literature and data review, as well as an option to define a user-specific farm. The full-sun reference is a hypothetical smallholder comparator. The generalized parameter workbook supports international applications, while the Mexican workbook contains a reference economic parameterization with regional contexts.
 
 **Model version:** 1.0.0
 
